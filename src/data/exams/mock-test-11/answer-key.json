@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "testId": "jft-mock-11",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「そと」（外）の反対は「なか」（中）です。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「まいにち」（毎日）は every day の意味です。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "先に帰るときに言うあいさつです。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "袋がほしいときは「はい、おねがいします」と言います。「けっこうです」は no thank you です。"
+    },
+    {
+      "questionId": "q005",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "日曜日に動物園に行く誘いです。"
+    },
+    {
+      "questionId": "q006",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「今日は静かですね」と言われ、体調が悪そうだと聞かれています。"
+    },
+    {
+      "questionId": "q007",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「レタス」 means “lettuce” in English."
+    },
+    {
+      "questionId": "q008",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q009",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They plan to meet on Wednesday at 10:00."
+    },
+    {
+      "questionId": "q010",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには午後1時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q011",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「lettuce」は日本語で「レタス」です。"
+    },
+    {
+      "questionId": "q012",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Aさんは美術館へ行くに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q013",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "They will meet at the library."
+    },
+    {
+      "questionId": "q014",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "お知らせには「受付でカードを見せてください」と書いてあります。"
+    },
+    {
+      "questionId": "q015",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「なす」 means “eggplant” in English."
+    },
+    {
+      "questionId": "q016",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "会話では美術館へ行く約束をしています。"
+    },
+    {
+      "questionId": "q017",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "After meeting, they will go to the river."
+    },
+    {
+      "questionId": "q018",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "このお知らせはcity hallについてです。"
+    },
+    {
+      "questionId": "q019",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「eggplant」は日本語で「なす」です。"
+    },
+    {
+      "questionId": "q020",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Bさんは月曜日の午後3時に行くと言っています。"
+    },
+    {
+      "questionId": "q021",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "B says, “I will bring a map.”"
+    },
+    {
+      "questionId": "q022",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "【学校からのお知らせ】日曜日は休みです。午前9時から午後4時まで利用できます。ごみを持ち帰ってください。 日曜日は休みです。"
+    },
+    {
+      "questionId": "q023",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「きのこ」 means “mushroom” in English."
+    },
+    {
+      "questionId": "q024",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q025",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "They plan to meet on Wednesday at 10:30."
+    },
+    {
+      "questionId": "q026",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "お知らせには午前9時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q027",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「mushroom」は日本語で「きのこ」です。"
+    },
+    {
+      "questionId": "q028",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Aさんはお祭りへ行くに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q029",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "They will meet at the school gate."
+    },
+    {
+      "questionId": "q030",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "お知らせには「ごみを持ち帰ってください」と書いてあります。"
+    },
+    {
+      "questionId": "q031",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「とうもろこし」 means “corn” in English."
+    },
+    {
+      "questionId": "q032",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "会話では公園へ行く約束をしています。"
+    },
+    {
+      "questionId": "q033",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "After meeting, they will go to the flower shop."
+    },
+    {
+      "questionId": "q034",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "このお知らせはschoolについてです。"
+    },
+    {
+      "questionId": "q035",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「corn」は日本語で「とうもろこし」です。"
+    },
+    {
+      "questionId": "q036",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Bさんは月曜日の午後4時に行くと言っています。"
+    },
+    {
+      "questionId": "q037",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "B says, “I will bring a notebook.”"
+    },
+    {
+      "questionId": "q038",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "【美術館からのお知らせ】水曜日は休みです。午後5時から午後9時まで利用できます。大きな声で話さないでください。 水曜日は休みです。"
+    },
+    {
+      "questionId": "q039",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「まめ」 means “beans” in English."
+    },
+    {
+      "questionId": "q040",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q041",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "They plan to meet on Wednesday at 11:00."
+    },
+    {
+      "questionId": "q042",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "お知らせには午後5時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q043",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「beans」は日本語で「まめ」です。"
+    },
+    {
+      "questionId": "q044",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Aさんは映画を見るに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q045",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They will meet at the post office."
+    },
+    {
+      "questionId": "q046",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには「大きな声で話さないでください」と書いてあります。"
+    },
+    {
+      "questionId": "q047",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "After meeting, they will go to the art museum."
+    },
+    {
+      "questionId": "q048",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "このお知らせはart museumについてです。"
+    }
+  ]
+}

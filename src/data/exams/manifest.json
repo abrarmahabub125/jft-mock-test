@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "tests": [
+    {
+      "id": "jft-mock-01",
+      "title": "JFT Mock Test 1",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-01/exam.json"
+    },
+    {
+      "id": "jft-mock-02",
+      "title": "JFT Mock Test 2",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-02/exam.json"
+    },
+    {
+      "id": "jft-mock-03",
+      "title": "JFT Mock Test 3",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-03/exam.json"
+    },
+    {
+      "id": "jft-mock-04",
+      "title": "JFT Mock Test 4",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-04/exam.json"
+    },
+    {
+      "id": "jft-mock-05",
+      "title": "JFT Mock Test 5",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-05/exam.json"
+    },
+    {
+      "id": "jft-mock-06",
+      "title": "JFT Mock Test 6",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-06/exam.json"
+    },
+    {
+      "id": "jft-mock-07",
+      "title": "JFT Mock Test 7",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-07/exam.json"
+    },
+    {
+      "id": "jft-mock-08",
+      "title": "JFT Mock Test 8",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-08/exam.json"
+    },
+    {
+      "id": "jft-mock-09",
+      "title": "JFT Mock Test 9",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-09/exam.json"
+    },
+    {
+      "id": "jft-mock-10",
+      "title": "JFT Mock Test 10",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-10/exam.json"
+    },
+    {
+      "id": "jft-mock-11",
+      "title": "JFT Mock Test 11",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-11/exam.json"
+    },
+    {
+      "id": "jft-mock-12",
+      "title": "JFT Mock Test 12",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-12/exam.json"
+    },
+    {
+      "id": "jft-mock-13",
+      "title": "JFT Mock Test 13",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-13/exam.json"
+    },
+    {
+      "id": "jft-mock-14",
+      "title": "JFT Mock Test 14",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-14/exam.json"
+    },
+    {
+      "id": "jft-mock-15",
+      "title": "JFT Mock Test 15",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-15/exam.json"
+    },
+    {
+      "id": "jft-mock-16",
+      "title": "JFT Mock Test 16",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-16/exam.json"
+    },
+    {
+      "id": "jft-mock-17",
+      "title": "JFT Mock Test 17",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-17/exam.json"
+    },
+    {
+      "id": "jft-mock-18",
+      "title": "JFT Mock Test 18",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-18/exam.json"
+    },
+    {
+      "id": "jft-mock-19",
+      "title": "JFT Mock Test 19",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-19/exam.json"
+    },
+    {
+      "id": "jft-mock-20",
+      "title": "JFT Mock Test 20",
+      "description": "48 original practice questions across four skill sections.",
+      "durationMinutes": 60,
+      "questionCount": 48,
+      "difficulty": "beginner",
+      "status": "published",
+      "examFile": "mock-test-20/exam.json"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "testId": "jft-mock-02",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "はしで食べ物を「食べる」と言います。切るはナイフなどで行います。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「ね」はロー文字で ne と読みます。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "店員を呼ぶときは「すみません」と言います。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「ぜひ！」は yes, gladly という意味です。喜んで来るということです。"
+    },
+    {
+      "questionId": "q005",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「土曜日の三時に駅で」と書いてあります。"
+    },
+    {
+      "questionId": "q006",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「あしたはちょっと…」は、やんわり断る言い方です。"
+    },
+    {
+      "questionId": "q007",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「へや」 means “room” in English."
+    },
+    {
+      "questionId": "q008",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "会話ではレストランへ行く約束をしています。"
+    },
+    {
+      "questionId": "q009",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "図書館で勉強しようと誘っています。"
+    },
+    {
+      "questionId": "q010",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "夏休みのあいだは日曜日も開いています。"
+    },
+    {
+      "questionId": "q011",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「room」は日本語で「へや」です。"
+    },
+    {
+      "questionId": "q012",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Bさんは土曜日の午前11時に行くと言っています。"
+    },
+    {
+      "questionId": "q013",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「ここに座ってもいいですか」と聞いています。"
+    },
+    {
+      "questionId": "q014",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「駅の北口」と書いてあります。"
+    },
+    {
+      "questionId": "q015",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「にわ」 means “garden” in English."
+    },
+    {
+      "questionId": "q016",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q017",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「バスで行きます」と言っています。"
+    },
+    {
+      "questionId": "q018",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「千キロまで」＝ weight limit です。"
+    },
+    {
+      "questionId": "q019",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「garden」は日本語で「にわ」です。"
+    },
+    {
+      "questionId": "q020",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Aさんは料理をするに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q021",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「いつもより遅く起きました」の意味です。"
+    },
+    {
+      "questionId": "q022",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「水曜日」と書いてあります。"
+    },
+    {
+      "questionId": "q023",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「かぎ」 means “key” in English."
+    },
+    {
+      "questionId": "q024",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "会話ではデパートへ行く約束をしています。"
+    },
+    {
+      "questionId": "q025",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "予約の名前をたずねています。"
+    },
+    {
+      "questionId": "q026",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「まず」= first です。最初にごはんをたきます。"
+    },
+    {
+      "questionId": "q027",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「key」は日本語で「かぎ」です。"
+    },
+    {
+      "questionId": "q028",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Bさんは土曜日の午後1時に行くと言っています。"
+    },
+    {
+      "questionId": "q029",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「はし」（箸）の練習を毎日しています。"
+    },
+    {
+      "questionId": "q030",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「カウンターで聞いてください」と書いてあります。"
+    },
+    {
+      "questionId": "q031",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「さいふ」 means “wallet” in English."
+    },
+    {
+      "questionId": "q032",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q033",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「朝6時に開きます」と言っています。"
+    },
+    {
+      "questionId": "q034",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「引っ越し」= moving です。店の場所が変わります。"
+    },
+    {
+      "questionId": "q035",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「wallet」は日本語で「さいふ」です。"
+    },
+    {
+      "questionId": "q036",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Aさんは昼ごはんを食べるに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q037",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「みずぎ」（水着）= swimwear をたずねています。"
+    },
+    {
+      "questionId": "q038",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「大雨のとき」と書いてあります。"
+    },
+    {
+      "questionId": "q039",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「かばん」 means “bag” in English."
+    },
+    {
+      "questionId": "q040",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "会話ではテニスコートへ行く約束をしています。"
+    },
+    {
+      "questionId": "q041",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「二日前に」と言っています。"
+    },
+    {
+      "questionId": "q042",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「先着50名」＝ first 50 people です。"
+    },
+    {
+      "questionId": "q043",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「bag」は日本語で「かばん」です。"
+    },
+    {
+      "questionId": "q044",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Bさんは土曜日の午後2時に行くと言っています。"
+    },
+    {
+      "questionId": "q045",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「気温が高くて」と理由を言っています。"
+    },
+    {
+      "questionId": "q046",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「印刷しないで」＝ do not print、「画面で見て」＝ view on screen です。"
+    },
+    {
+      "questionId": "q047",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「お別れしましょう」= let's say goodbye です。"
+    },
+    {
+      "questionId": "q048",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "【図書館からのお知らせ】月曜日は休みです。午前8時から午後3時まで利用できます。館内で食べないでください。 月曜日は休みです。"
+    }
+  ]
+}

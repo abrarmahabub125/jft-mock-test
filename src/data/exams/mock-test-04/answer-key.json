@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "testId": "jft-mock-04",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「でんしゃ」（電車）は train という意味です。バスは bus です。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「コーヒー」は coffee の意味です。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "買いたいときは「買いたいです」と言います。〜たい は want to の意味です。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "体の調子を言うときは「あたまがいたいです」（My head hurts）と言います。"
+    },
+    {
+      "questionId": "q005",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「牛乳を買ってきてください」と書いてあります。"
+    },
+    {
+      "questionId": "q006",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "気温15度で「少し寒い」と言っています。"
+    },
+    {
+      "questionId": "q007",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「かさ」 means “umbrella” in English."
+    },
+    {
+      "questionId": "q008",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "会話では駅へ行く約束をしています。"
+    },
+    {
+      "questionId": "q009",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "B says, “I will bring a map.”"
+    },
+    {
+      "questionId": "q010",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "【学校からのお知らせ】水曜日は休みです。午前9時から午後4時まで利用できます。ごみを持ち帰ってください。 水曜日は休みです。"
+    },
+    {
+      "questionId": "q011",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「umbrella」は日本語で「かさ」です。"
+    },
+    {
+      "questionId": "q012",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Bさんは土曜日の午後5時に行くと言っています。"
+    },
+    {
+      "questionId": "q013",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "They plan to meet on Monday at 10:30."
+    },
+    {
+      "questionId": "q014",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "お知らせには午前9時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q015",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「とけい」 means “clock” in English."
+    },
+    {
+      "questionId": "q016",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q017",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "They will meet at the school gate."
+    },
+    {
+      "questionId": "q018",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "お知らせには「ごみを持ち帰ってください」と書いてあります。"
+    },
+    {
+      "questionId": "q019",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「clock」は日本語で「とけい」です。"
+    },
+    {
+      "questionId": "q020",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Aさんはテニスをするに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q021",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "After meeting, they will go to the flower shop."
+    },
+    {
+      "questionId": "q022",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "このお知らせはschoolについてです。"
+    },
+    {
+      "questionId": "q023",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「えんぴつ」 means “pencil” in English."
+    },
+    {
+      "questionId": "q024",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "会話ではお祭りの会場へ行く約束をしています。"
+    },
+    {
+      "questionId": "q025",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "B says, “I will bring a notebook.”"
+    },
+    {
+      "questionId": "q026",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "【美術館からのお知らせ】土曜日は休みです。午後5時から午後9時まで利用できます。大きな声で話さないでください。 土曜日は休みです。"
+    },
+    {
+      "questionId": "q027",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「pencil」は日本語で「えんぴつ」です。"
+    },
+    {
+      "questionId": "q028",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Bさんは土曜日の午後6時に行くと言っています。"
+    },
+    {
+      "questionId": "q029",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "They plan to meet on Monday at 11:00."
+    },
+    {
+      "questionId": "q030",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "お知らせには午後5時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q031",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「ノート」 means “notebook” in English."
+    },
+    {
+      "questionId": "q032",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q033",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They will meet at the post office."
+    },
+    {
+      "questionId": "q034",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには「大きな声で話さないでください」と書いてあります。"
+    },
+    {
+      "questionId": "q035",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「notebook」は日本語で「ノート」です。"
+    },
+    {
+      "questionId": "q036",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Aさんは友だちに会うに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q037",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "After meeting, they will go to the art museum."
+    },
+    {
+      "questionId": "q038",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "このお知らせはart museumについてです。"
+    },
+    {
+      "questionId": "q039",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「じしょ」 means “dictionary” in English."
+    },
+    {
+      "questionId": "q040",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "会話では友だちの家へ行く約束をしています。"
+    },
+    {
+      "questionId": "q041",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "B says, “I will bring a ticket.”"
+    },
+    {
+      "questionId": "q042",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "【駅からのお知らせ】火曜日は休みです。午後2時から午後6時まで利用できます。入口に自転車を止めないでください。 火曜日は休みです。"
+    },
+    {
+      "questionId": "q043",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「dictionary」は日本語で「じしょ」です。"
+    },
+    {
+      "questionId": "q044",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Bさんは土曜日の午後7時に行くと言っています。"
+    },
+    {
+      "questionId": "q045",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They plan to meet on Monday at 13:00."
+    },
+    {
+      "questionId": "q046",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには午後2時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q047",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They will meet at the cafe."
+    },
+    {
+      "questionId": "q048",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには「入口に自転車を止めないでください」と書いてあります。"
+    }
+  ]
+}

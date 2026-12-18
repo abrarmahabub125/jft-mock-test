@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "testId": "jft-mock-16",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「りょうり」（料理）は cooking の意味です。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「ちかてつ」（地下鉄）は subway という意味です。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「少々」= a short moment、「おまちください」= please wait です。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「受け取ってください」= please pick up / receive です。"
+    },
+    {
+      "questionId": "q005",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「現金しか使えません」= cash only です。"
+    },
+    {
+      "questionId": "q006",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「全然辛くない」と言っています。"
+    },
+    {
+      "questionId": "q007",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「せんたく」 means “laundry” in English."
+    },
+    {
+      "questionId": "q008",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "会話では駅へ行く約束をしています。"
+    },
+    {
+      "questionId": "q009",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "B says, “I will bring a library card.”"
+    },
+    {
+      "questionId": "q010",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "【郵便局からのお知らせ】木曜日は休みです。午前10時から午後5時まで利用できます。くつをぬいでください。 木曜日は休みです。"
+    },
+    {
+      "questionId": "q011",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「laundry」は日本語で「せんたく」です。"
+    },
+    {
+      "questionId": "q012",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Bさんは水曜日の午後5時に行くと言っています。"
+    },
+    {
+      "questionId": "q013",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "They plan to meet on Thursday at 13:30."
+    },
+    {
+      "questionId": "q014",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "お知らせには午前10時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q015",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「そうじ」 means “cleaning” in English."
+    },
+    {
+      "questionId": "q016",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q017",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They will meet at the city hall."
+    },
+    {
+      "questionId": "q018",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには「くつをぬいでください」と書いてあります。"
+    },
+    {
+      "questionId": "q019",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「cleaning」は日本語で「そうじ」です。"
+    },
+    {
+      "questionId": "q020",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Aさんはテニスをするに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q021",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "After meeting, they will go to the language school."
+    },
+    {
+      "questionId": "q022",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "このお知らせはpost officeについてです。"
+    },
+    {
+      "questionId": "q023",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「りょうり」 means “cooking” in English."
+    },
+    {
+      "questionId": "q024",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "会話ではお祭りの会場へ行く約束をしています。"
+    },
+    {
+      "questionId": "q025",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "B says, “I will bring a camera.”"
+    },
+    {
+      "questionId": "q026",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "【プールからのお知らせ】日曜日は休みです。午後6時から午後10時まで利用できます。写真を撮らないでください。 日曜日は休みです。"
+    },
+    {
+      "questionId": "q027",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「cooking」は日本語で「りょうり」です。"
+    },
+    {
+      "questionId": "q028",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Bさんは水曜日の午後6時に行くと言っています。"
+    },
+    {
+      "questionId": "q029",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They plan to meet on Thursday at 14:00."
+    },
+    {
+      "questionId": "q030",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには午後6時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q031",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「かいもの」 means “shopping” in English."
+    },
+    {
+      "questionId": "q032",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q033",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They will meet at the supermarket."
+    },
+    {
+      "questionId": "q034",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには「写真を撮らないでください」と書いてあります。"
+    },
+    {
+      "questionId": "q035",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「shopping」は日本語で「かいもの」です。"
+    },
+    {
+      "questionId": "q036",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Aさんは友だちに会うに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q037",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "After meeting, they will go to the hospital."
+    },
+    {
+      "questionId": "q038",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "このお知らせはswimming poolについてです。"
+    },
+    {
+      "questionId": "q039",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「しごと」 means “work” in English."
+    },
+    {
+      "questionId": "q040",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "会話では友だちの家へ行く約束をしています。"
+    },
+    {
+      "questionId": "q041",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "B says, “I will bring a shopping bag.”"
+    },
+    {
+      "questionId": "q042",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "【スーパーからのお知らせ】水曜日は休みです。午後3時から午後7時まで利用できます。携帯電話を使わないでください。 水曜日は休みです。"
+    },
+    {
+      "questionId": "q043",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「work」は日本語で「しごと」です。"
+    },
+    {
+      "questionId": "q044",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Bさんは水曜日の午後7時に行くと言っています。"
+    },
+    {
+      "questionId": "q045",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They plan to meet on Thursday at 15:00."
+    },
+    {
+      "questionId": "q046",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには午後3時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q047",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "They will meet at the museum entrance."
+    },
+    {
+      "questionId": "q048",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "お知らせには「携帯電話を使わないでください」と書いてあります。"
+    }
+  ]
+}

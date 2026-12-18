@@ -1,0 +1,202 @@
+/* JFT Mock Test — semantic design tokens (light-first) */
+:root {
+  color-scheme: light;
+
+  /* Base surfaces — cool blue-tinted neutrals */
+  --bg: oklch(0.976 0.008 258);
+  --fg: oklch(0.25 0.04 265);
+  --surface: oklch(0.992 0.004 258);
+  --surface-fg: oklch(0.25 0.04 265);
+  --card: oklch(1 0 0);
+  --card-fg: oklch(0.25 0.04 265);
+  --popover: oklch(1 0 0);
+  --popover-fg: oklch(0.25 0.04 265);
+
+  /* Brand — royal indigo */
+  --primary: oklch(0.52 0.19 272);
+  --primary-fg: oklch(0.99 0.005 258);
+  --secondary: oklch(0.93 0.03 262);
+  --secondary-fg: oklch(0.34 0.09 268);
+
+  /* Text on a white surface inside a brand gradient — dark in BOTH themes */
+  --on-brand: oklch(0.36 0.14 274);
+
+  /* Brand gradient stops — dark in both themes for white-text contrast */
+  --brand-from: oklch(0.42 0.17 278);
+  --brand-to: oklch(0.52 0.19 292);
+
+  /* Text hierarchy */
+  --muted: oklch(0.953 0.012 258);
+  --muted-fg: oklch(0.53 0.03 264);
+  --accent: oklch(0.945 0.04 275);
+  --accent-fg: oklch(0.42 0.16 274);
+
+  /* Status */
+  --destructive: oklch(0.58 0.21 22);
+  --destructive-fg: oklch(0.99 0.01 85);
+  --success: oklch(0.58 0.14 165);
+  --success-fg: oklch(0.99 0.01 165);
+  --warning: oklch(0.78 0.16 82);
+  --warning-fg: oklch(0.32 0.08 70);
+  --info: oklch(0.6 0.13 225);
+  --info-fg: oklch(0.99 0.005 225);
+
+  /* Skill palette — four distinct hues */
+  --skill-script: oklch(0.55 0.2 292); /* violet */
+  --skill-conversation: oklch(0.57 0.15 215); /* ocean blue */
+  --skill-listening: oklch(0.62 0.16 35); /* coral */
+  --skill-reading: oklch(0.58 0.13 165); /* teal-green */
+
+  /* Exam states */
+  --exam-active: oklch(0.52 0.19 272);
+  --exam-answered: oklch(0.57 0.15 215);
+  --exam-unanswered: oklch(0.94 0.012 258);
+  --exam-flagged: oklch(0.78 0.16 82);
+
+  /* Answers */
+  --answer-correct: oklch(0.58 0.14 165);
+  --answer-incorrect: oklch(0.58 0.21 22);
+  --answer-selected: oklch(0.52 0.19 272);
+
+  /* Borders */
+  --border: oklch(0.9 0.018 262);
+  --input: oklch(0.9 0.018 262);
+  --ring: oklch(0.52 0.19 272);
+
+  /* Scrollbar */
+  --scrollbar-thumb: oklch(0.78 0.06 272 / 0.85);
+  --scrollbar-thumb-hover: oklch(0.52 0.19 272 / 0.9);
+
+  /* Typography */
+  --font-sans:
+    "Inter", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo,
+    system-ui, sans-serif;
+
+  --text-display: clamp(2rem, 4.5vw, 3rem);
+  --text-display--lh: 1.12;
+  --text-page-title: clamp(1.375rem, 2.5vw, 1.75rem);
+  --text-page-title--lh: 1.25;
+  --text-section-title: clamp(1.125rem, 2vw, 1.375rem);
+  --text-section-title--lh: 1.35;
+  --text-card-title: clamp(1rem, 1.5vw, 1.125rem);
+  --text-card-title--lh: 1.45;
+  --text-body: 0.9375rem;
+  --text-body--lh: 1.65;
+  --text-small: 0.875rem;
+  --text-small--lh: 1.55;
+  --text-caption: 0.78125rem;
+  --text-caption--lh: 1.5;
+  --text-question: 1.0625rem;
+  --text-question--lh: 1.8;
+  --text-jp: 1.0625rem;
+  --text-jp--lh: 2;
+
+  /* Radius */
+  --radius: 0.75rem;
+  --radius-control: 0.625rem;
+  --radius-input: 0.625rem;
+  --radius-card: 1rem;
+  --radius-dialog: 1.25rem;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px oklch(0.24 0.03 260 / 0.06);
+  --shadow-md: 0 2px 8px oklch(0.24 0.03 260 / 0.08);
+  --shadow-lg: 0 8px 24px oklch(0.24 0.03 260 / 0.12);
+
+  /* Layout */
+  --layout-gutter: 1rem;
+  --layout-header-h: 3rem;
+  --layout-bottomnav-h: 3.5rem;
+  --layout-sidebar-w: 16rem;
+  --layout-max-content: 40rem;
+  --layout-max-exam: 48rem;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-med: 200ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --bg: oklch(0.17 0.03 268);
+  --fg: oklch(0.94 0.01 258);
+  --surface: oklch(0.21 0.03 268);
+  --surface-fg: oklch(0.94 0.01 258);
+  --card: oklch(0.235 0.032 268);
+  --card-fg: oklch(0.94 0.01 258);
+  --popover: oklch(0.245 0.034 268);
+  --popover-fg: oklch(0.94 0.01 258);
+
+  --primary: oklch(0.72 0.16 280);
+  --primary-fg: oklch(0.16 0.04 272);
+  --secondary: oklch(0.29 0.04 268);
+  --secondary-fg: oklch(0.9 0.02 262);
+
+  --on-brand: oklch(0.3 0.12 276);
+
+  --muted: oklch(0.27 0.03 268);
+  --muted-fg: oklch(0.7 0.025 262);
+  --accent: oklch(0.32 0.07 278);
+  --accent-fg: oklch(0.86 0.09 282);
+
+  --destructive: oklch(0.66 0.2 22);
+  --destructive-fg: oklch(0.14 0.02 22);
+  --success: oklch(0.7 0.14 165);
+  --success-fg: oklch(0.16 0.03 165);
+  --warning: oklch(0.81 0.15 82);
+  --warning-fg: oklch(0.24 0.05 72);
+  --info: oklch(0.72 0.13 225);
+  --info-fg: oklch(0.15 0.03 225);
+
+  --skill-script: oklch(0.72 0.17 296);
+  --skill-conversation: oklch(0.72 0.13 215);
+  --skill-listening: oklch(0.72 0.15 38);
+  --skill-reading: oklch(0.72 0.13 168);
+
+  --exam-active: oklch(0.72 0.16 280);
+  --exam-answered: oklch(0.72 0.13 215);
+  --exam-unanswered: oklch(0.3 0.03 268);
+  --exam-flagged: oklch(0.81 0.15 82);
+
+  --answer-correct: oklch(0.7 0.14 165);
+  --answer-incorrect: oklch(0.66 0.2 22);
+  --answer-selected: oklch(0.72 0.16 280);
+
+  --border: oklch(0.33 0.035 268);
+  --input: oklch(0.33 0.035 268);
+  --ring: oklch(0.68 0.18 35);
+
+  --scrollbar-thumb: oklch(0.52 0.1 275 / 0.8);
+  --scrollbar-thumb-hover: oklch(0.72 0.16 280 / 0.9);
+
+  --shadow-sm: 0 1px 2px oklch(0 0 0 / 0.3);
+  --shadow-md: 0 2px 8px oklch(0 0 0 / 0.35);
+  --shadow-lg: 0 8px 24px oklch(0 0 0 / 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-med: 0ms;
+  }
+}
+
+/* Tablet */
+@media (min-width: 48rem) {
+  :root {
+    --layout-gutter: 1.5rem;
+    --layout-header-h: 3.5rem;
+    --layout-max-content: 44rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 64rem) {
+  :root {
+    --layout-gutter: 2rem;
+    --layout-max-content: 72rem;
+  }
+}

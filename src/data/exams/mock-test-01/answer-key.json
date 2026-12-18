@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "testId": "jft-mock-01",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「みず」（水）は英語で water という意味です。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「おかね」（お金）は money という意味です。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "店でのあいさつには「ありがとうございます」などの返答が適切です。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "わからないときは「すみません、わかりません」と言います。"
+    },
+    {
+      "questionId": "q005",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「〜ないでください」= please do not です。写真を取ることが禁止されています。"
+    },
+    {
+      "questionId": "q006",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "客は「このかばんをください」と言っています。"
+    },
+    {
+      "questionId": "q007",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「まど」 means “window” in English."
+    },
+    {
+      "questionId": "q008",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「さげる」= lower です。温度を下げます。"
+    },
+    {
+      "questionId": "q009",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「きって」＝ cut です。"
+    },
+    {
+      "questionId": "q010",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「寝る前に」と書いてあります。"
+    },
+    {
+      "questionId": "q011",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「window」は日本語で「まど」です。"
+    },
+    {
+      "questionId": "q012",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Aさんは日本語を勉強するに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q013",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「くもり」＝ cloudy です。"
+    },
+    {
+      "questionId": "q014",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「電気代」と書いてあります。"
+    },
+    {
+      "questionId": "q015",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「とびら」 means “door” in English."
+    },
+    {
+      "questionId": "q016",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "会話では図書館へ行く約束をしています。"
+    },
+    {
+      "questionId": "q017",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「おなまえ」＝ your name です。"
+    },
+    {
+      "questionId": "q018",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「おすすめ：カレーライス」と書いてあります。"
+    },
+    {
+      "questionId": "q019",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「door」は日本語で「とびら」です。"
+    },
+    {
+      "questionId": "q020",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Bさんは土曜日の午前9時に行くと言っています。"
+    },
+    {
+      "questionId": "q021",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「一時間」＝ one hour です。"
+    },
+    {
+      "questionId": "q022",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「あさ」（朝）届くと書いてあります。"
+    },
+    {
+      "questionId": "q023",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「つくえ」 means “desk” in English."
+    },
+    {
+      "questionId": "q024",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q025",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「なくしました」＝ lost です。"
+    },
+    {
+      "questionId": "q026",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「吸わないでください」です。たばこを吸うことが禁止されています。"
+    },
+    {
+      "questionId": "q027",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「desk」は日本語で「つくえ」です。"
+    },
+    {
+      "questionId": "q028",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Aさんは買い物をするに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q029",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「十日で」＝ within ten days です。"
+    },
+    {
+      "questionId": "q030",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "会社まで歩いて10分なので、歩いて行きます。"
+    },
+    {
+      "questionId": "q031",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「いす」 means “chair” in English."
+    },
+    {
+      "questionId": "q032",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "会話では映画館へ行く約束をしています。"
+    },
+    {
+      "questionId": "q033",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「電話番号」＝ phone number です。"
+    },
+    {
+      "questionId": "q034",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「硬貨と紙幣」= coins and bills です。"
+    },
+    {
+      "questionId": "q035",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「chair」は日本語で「いす」です。"
+    },
+    {
+      "questionId": "q036",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Bさんは土曜日の午前10時に行くと言っています。"
+    },
+    {
+      "questionId": "q037",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「遠慮します」= I will pass です。少し疲れているので行きません。"
+    },
+    {
+      "questionId": "q038",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「びょうきなので」と書いてあります。"
+    },
+    {
+      "questionId": "q039",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「でんき」 means “light” in English."
+    },
+    {
+      "questionId": "q040",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q041",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「来週の火曜日」と言っています。"
+    },
+    {
+      "questionId": "q042",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "入館は4時半までなので、5時には入れません。"
+    },
+    {
+      "questionId": "q043",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「light」は日本語で「でんき」です。"
+    },
+    {
+      "questionId": "q044",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Aさんは公園を散歩するに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q045",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「かばんを忘れました」と言っています。"
+    },
+    {
+      "questionId": "q046",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「かみなりが鳴ったら」と書いてあります。"
+    },
+    {
+      "questionId": "q047",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "先生に会いたいので、先生の部屋を聞いています。"
+    },
+    {
+      "questionId": "q048",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「延期」= postponed です。来週に変わりました。"
+    }
+  ]
+}

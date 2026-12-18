@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "testId": "jft-mock-13",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「くじ」（九時）は 9 o'clock です。「きゅうじ」も同じ読み方です。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「かいもの」（買い物）は shopping という意味です。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「〜の代わりに電話しています」という意味です。代わりに電話をかけています。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「もういっぱい」= one more cup です。もう一杯飲みませんかとさそわれています。"
+    },
+    {
+      "questionId": "q005",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「前の日までに」と書いてあります。"
+    },
+    {
+      "questionId": "q006",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「あめですよ」と言っています。"
+    },
+    {
+      "questionId": "q007",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「コーヒー」 means “coffee” in English."
+    },
+    {
+      "questionId": "q008",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q009",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "After meeting, they will go to the hospital."
+    },
+    {
+      "questionId": "q010",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "このお知らせはswimming poolについてです。"
+    },
+    {
+      "questionId": "q011",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「coffee」は日本語で「コーヒー」です。"
+    },
+    {
+      "questionId": "q012",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Aさんは日本語を勉強するに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q013",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "B says, “I will bring a shopping bag.”"
+    },
+    {
+      "questionId": "q014",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "【スーパーからのお知らせ】月曜日は休みです。午後3時から午後7時まで利用できます。携帯電話を使わないでください。 月曜日は休みです。"
+    },
+    {
+      "questionId": "q015",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「ジュース」 means “juice” in English."
+    },
+    {
+      "questionId": "q016",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "会話では図書館へ行く約束をしています。"
+    },
+    {
+      "questionId": "q017",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "They plan to meet on Wednesday at 15:00."
+    },
+    {
+      "questionId": "q018",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "お知らせには午後3時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q019",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「juice」は日本語で「ジュース」です。"
+    },
+    {
+      "questionId": "q020",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Bさんは水曜日の午前9時に行くと言っています。"
+    },
+    {
+      "questionId": "q021",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They will meet at the museum entrance."
+    },
+    {
+      "questionId": "q022",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには「携帯電話を使わないでください」と書いてあります。"
+    },
+    {
+      "questionId": "q023",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「さら」 means “plate” in English."
+    },
+    {
+      "questionId": "q024",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q025",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "After meeting, they will go to the bookstore."
+    },
+    {
+      "questionId": "q026",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "このお知らせはsupermarketについてです。"
+    },
+    {
+      "questionId": "q027",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「plate」は日本語で「さら」です。"
+    },
+    {
+      "questionId": "q028",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Aさんは買い物をするに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q029",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "B says, “I will bring a water bottle.”"
+    },
+    {
+      "questionId": "q030",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "【公民館からのお知らせ】木曜日は休みです。午前11時から午後6時まで利用できます。利用する前に予約してください。 木曜日は休みです。"
+    },
+    {
+      "questionId": "q031",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「はし」 means “chopsticks” in English."
+    },
+    {
+      "questionId": "q032",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "会話では映画館へ行く約束をしています。"
+    },
+    {
+      "questionId": "q033",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They plan to meet on Wednesday at 16:00."
+    },
+    {
+      "questionId": "q034",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには午前11時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q035",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「chopsticks」は日本語で「はし」です。"
+    },
+    {
+      "questionId": "q036",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Bさんは水曜日の午前10時に行くと言っています。"
+    },
+    {
+      "questionId": "q037",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They will meet at the park gate."
+    },
+    {
+      "questionId": "q038",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには「利用する前に予約してください」と書いてあります。"
+    },
+    {
+      "questionId": "q039",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「スプーン」 means “spoon” in English."
+    },
+    {
+      "questionId": "q040",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q041",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "After meeting, they will go to the restaurant."
+    },
+    {
+      "questionId": "q042",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "このお知らせはcommunity centerについてです。"
+    },
+    {
+      "questionId": "q043",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「spoon」は日本語で「スプーン」です。"
+    },
+    {
+      "questionId": "q044",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Aさんは公園を散歩するに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q045",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "B says, “I will bring a lunch box.”"
+    },
+    {
+      "questionId": "q046",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "【図書館からのお知らせ】日曜日は休みです。午前8時から午後3時まで利用できます。館内で食べないでください。 日曜日は休みです。"
+    },
+    {
+      "questionId": "q047",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They plan to meet on Thursday at 9:00."
+    },
+    {
+      "questionId": "q048",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには午前8時から利用できると書いてあります。"
+    }
+  ]
+}

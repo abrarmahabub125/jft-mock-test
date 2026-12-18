@@ -1,0 +1,27 @@
+{
+  "$comment": "Answer key for the matching exam.json. One entry per question. Placed here so answers are code-split separately from the exam UI; they only load after submission. NOTE: assets shipped to the browser are never truly secret from a determined user inspecting network payloads.",
+  "schemaVersion": 1,
+  "testId": "jft-mock-21",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": ["a"],
+      "explanation": "「みず」（水）は英語で water という意味です。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": ["a"],
+      "explanation": "店でのあいさつには「ありがとうございます」などの返答が適切です。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": ["b"],
+      "explanation": "女は「次の電車」と言っています。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": ["a"],
+      "explanation": "「〜ないでください」= please do not です。写真を取ることが禁止されています。"
+    }
+  ]
+}

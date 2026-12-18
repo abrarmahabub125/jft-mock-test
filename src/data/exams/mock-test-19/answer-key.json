@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "testId": "jft-mock-19",
+  "answers": [
+    {
+      "questionId": "q001",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「ふゆ」（冬）は winter の意味です。"
+    },
+    {
+      "questionId": "q002",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「はやい」（早い・速い）は fast or early の意味です。"
+    },
+    {
+      "questionId": "q003",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「おりるかた」（降りる方）＝ people getting off です。"
+    },
+    {
+      "questionId": "q004",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「予約」= reservation です。事前に予約が必要です。"
+    },
+    {
+      "questionId": "q005",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「金曜日までに」と書いてあります。"
+    },
+    {
+      "questionId": "q006",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「レジ」＝ cash register です。"
+    },
+    {
+      "questionId": "q007",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「びょういん」 means “hospital” in English."
+    },
+    {
+      "questionId": "q008",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q009",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "They plan to meet on Friday at 11:00."
+    },
+    {
+      "questionId": "q010",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "お知らせには午後5時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q011",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「hospital」は日本語で「びょういん」です。"
+    },
+    {
+      "questionId": "q012",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Aさんは美術館へ行くに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q013",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They will meet at the post office."
+    },
+    {
+      "questionId": "q014",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには「大きな声で話さないでください」と書いてあります。"
+    },
+    {
+      "questionId": "q015",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「やっきょく」 means “pharmacy” in English."
+    },
+    {
+      "questionId": "q016",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "会話では美術館へ行く約束をしています。"
+    },
+    {
+      "questionId": "q017",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "After meeting, they will go to the art museum."
+    },
+    {
+      "questionId": "q018",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "このお知らせはart museumについてです。"
+    },
+    {
+      "questionId": "q019",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「pharmacy」は日本語で「やっきょく」です。"
+    },
+    {
+      "questionId": "q020",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Bさんは金曜日の午後3時に行くと言っています。"
+    },
+    {
+      "questionId": "q021",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "B says, “I will bring a ticket.”"
+    },
+    {
+      "questionId": "q022",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "【駅からのお知らせ】水曜日は休みです。午後2時から午後6時まで利用できます。入口に自転車を止めないでください。 水曜日は休みです。"
+    },
+    {
+      "questionId": "q023",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「こうさてん」 means “intersection” in English."
+    },
+    {
+      "questionId": "q024",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q025",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They plan to meet on Friday at 13:00."
+    },
+    {
+      "questionId": "q026",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "お知らせには午後2時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q027",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「intersection」は日本語で「こうさてん」です。"
+    },
+    {
+      "questionId": "q028",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Aさんはお祭りへ行くに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q029",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They will meet at the cafe."
+    },
+    {
+      "questionId": "q030",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには「入口に自転車を止めないでください」と書いてあります。"
+    },
+    {
+      "questionId": "q031",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「しんごう」 means “traffic light” in English."
+    },
+    {
+      "questionId": "q032",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "会話では公園へ行く約束をしています。"
+    },
+    {
+      "questionId": "q033",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "After meeting, they will go to the community center."
+    },
+    {
+      "questionId": "q034",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "このお知らせはstationについてです。"
+    },
+    {
+      "questionId": "q035",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「traffic light」は日本語で「しんごう」です。"
+    },
+    {
+      "questionId": "q036",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Bさんは金曜日の午後4時に行くと言っています。"
+    },
+    {
+      "questionId": "q037",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "B says, “I will bring a library card.”"
+    },
+    {
+      "questionId": "q038",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "【郵便局からのお知らせ】土曜日は休みです。午前10時から午後5時まで利用できます。くつをぬいでください。 土曜日は休みです。"
+    },
+    {
+      "questionId": "q039",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "「じてんしゃ」 means “bicycle” in English."
+    },
+    {
+      "questionId": "q040",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "「いいですね」と言っているので、Bさんは誘いを受けています。"
+    },
+    {
+      "questionId": "q041",
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They plan to meet on Friday at 13:30."
+    },
+    {
+      "questionId": "q042",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "お知らせには午前10時から利用できると書いてあります。"
+    },
+    {
+      "questionId": "q043",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "「bicycle」は日本語で「じてんしゃ」です。"
+    },
+    {
+      "questionId": "q044",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Aさんは映画を見るに誘い、Bさんは賛成しています。"
+    },
+    {
+      "questionId": "q045",
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "They will meet at the city hall."
+    },
+    {
+      "questionId": "q046",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "お知らせには「くつをぬいでください」と書いてあります。"
+    },
+    {
+      "questionId": "q047",
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "After meeting, they will go to the language school."
+    },
+    {
+      "questionId": "q048",
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "このお知らせはpost officeについてです。"
+    }
+  ]
+}

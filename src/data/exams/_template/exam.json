@@ -1,0 +1,86 @@
+{
+  "$comment": "Schema for JFT mock-test exam files. Copy this file, rename to your exam id, fill every field. Place at src/data/exams/<your-exam-folder>/exam.json next to an answer-key.json, then add a manifest entry — no code changes needed.",
+  "schemaVersion": 1,
+  "id": "jft-mock-21",
+  "title": "JFT Mock Test 21",
+  "description": "48 original practice questions across four skill sections.",
+  "durationMinutes": 60,
+  "language": "ja",
+  "contentType": "practice",
+  "sections": [
+    {
+      "id": "script-vocabulary",
+      "title": "Script & Vocabulary",
+      "questionIds": ["q001", "q002", "q003", "q004"]
+    },
+    {
+      "id": "conversation-expression",
+      "title": "Conversation & Expression",
+      "questionIds": ["q005", "q006", "q007", "q008"]
+    },
+    {
+      "id": "listening",
+      "title": "Listening Comprehension",
+      "questionIds": ["q009", "q010", "q011", "q012"]
+    },
+    {
+      "id": "reading",
+      "title": "Reading Comprehension",
+      "questionIds": ["q013", "q014", "q015", "q016"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "みず\n\nWhich word means 'water'?",
+      "options": [
+        { "id": "a", "text": "水" },
+        { "id": "b", "text": "火" },
+        { "id": "c", "text": "風" },
+        { "id": "d", "text": "土" }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q002",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "(In a shop)\n\n店員：いらっしゃいませ。\n客：＿＿＿",
+      "options": [
+        { "id": "a", "text": "ありがとうございます" },
+        { "id": "b", "text": "お元気ですか" },
+        { "id": "c", "text": "さようなら" },
+        { "id": "d", "text": "おやすみなさい" }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q003",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript)\n\n男：すみません、この電車は東京に行きますか。\n女：いいえ、次の電車です。\n\nQuestion: Which train goes to Tokyo?",
+      "options": [
+        { "id": "a", "text": "This train" },
+        { "id": "b", "text": "The next train" },
+        { "id": "c", "text": "The last train" },
+        { "id": "d", "text": "No train today" }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q004",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "(Sign)\n\n写真を撮らないでください。\n\nWhat does this sign mean?",
+      "options": [
+        { "id": "a", "text": "Please do not take photos" },
+        { "id": "b", "text": "Please take photos" },
+        { "id": "c", "text": "Photos are for sale" },
+        { "id": "d", "text": "The photographer is here" }
+      ],
+      "points": 1
+    }
+  ]
+}

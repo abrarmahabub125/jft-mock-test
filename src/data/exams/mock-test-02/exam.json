@@ -1,0 +1,1285 @@
+{
+  "schemaVersion": 1,
+  "id": "jft-mock-02",
+  "title": "JFT Mock Test 2",
+  "description": "48 original practice questions across four skill sections.",
+  "durationMinutes": 60,
+  "language": "ja",
+  "contentType": "practice",
+  "sections": [
+    {
+      "id": "script-vocabulary",
+      "title": "Script & Vocabulary",
+      "questionIds": [
+        "q001",
+        "q002",
+        "q007",
+        "q011",
+        "q015",
+        "q019",
+        "q023",
+        "q027",
+        "q031",
+        "q035",
+        "q039",
+        "q043"
+      ]
+    },
+    {
+      "id": "conversation-expression",
+      "title": "Conversation & Expression",
+      "questionIds": [
+        "q003",
+        "q004",
+        "q008",
+        "q012",
+        "q016",
+        "q020",
+        "q024",
+        "q028",
+        "q032",
+        "q036",
+        "q040",
+        "q044"
+      ]
+    },
+    {
+      "id": "listening",
+      "title": "Listening Comprehension",
+      "questionIds": [
+        "q006",
+        "q009",
+        "q013",
+        "q017",
+        "q021",
+        "q025",
+        "q029",
+        "q033",
+        "q037",
+        "q041",
+        "q045",
+        "q047"
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading Comprehension",
+      "questionIds": [
+        "q005",
+        "q010",
+        "q014",
+        "q018",
+        "q022",
+        "q026",
+        "q030",
+        "q034",
+        "q038",
+        "q042",
+        "q046",
+        "q048"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "「はし」で食べ物を何と言いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "切る (kiru)"
+        },
+        {
+          "id": "b",
+          "text": "食べる (taberu)"
+        },
+        {
+          "id": "c",
+          "text": "飲む (nomu)"
+        },
+        {
+          "id": "d",
+          "text": "見る (miru)"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q002",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "ひらがな「ね」の読み方はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "ne"
+        },
+        {
+          "id": "b",
+          "text": "no"
+        },
+        {
+          "id": "c",
+          "text": "na"
+        },
+        {
+          "id": "d",
+          "text": "ni"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q007",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "【単語】「へや」の意味はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "garden"
+        },
+        {
+          "id": "b",
+          "text": "room"
+        },
+        {
+          "id": "c",
+          "text": "key"
+        },
+        {
+          "id": "d",
+          "text": "wallet"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q011",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "日本語で「room」を表す言葉はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "かぎ"
+        },
+        {
+          "id": "b",
+          "text": "さいふ"
+        },
+        {
+          "id": "c",
+          "text": "へや"
+        },
+        {
+          "id": "d",
+          "text": "かばん"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q015",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "【単語】「にわ」の意味はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "key"
+        },
+        {
+          "id": "b",
+          "text": "wallet"
+        },
+        {
+          "id": "c",
+          "text": "garden"
+        },
+        {
+          "id": "d",
+          "text": "bag"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q019",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "日本語で「garden」を表す言葉はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "さいふ"
+        },
+        {
+          "id": "b",
+          "text": "かばん"
+        },
+        {
+          "id": "c",
+          "text": "くつ"
+        },
+        {
+          "id": "d",
+          "text": "にわ"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q023",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "【単語】「かぎ」の意味はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "wallet"
+        },
+        {
+          "id": "b",
+          "text": "bag"
+        },
+        {
+          "id": "c",
+          "text": "shoes"
+        },
+        {
+          "id": "d",
+          "text": "key"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q027",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "日本語で「key」を表す言葉はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "かぎ"
+        },
+        {
+          "id": "b",
+          "text": "かばん"
+        },
+        {
+          "id": "c",
+          "text": "くつ"
+        },
+        {
+          "id": "d",
+          "text": "くつした"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q031",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "【単語】「さいふ」の意味はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "wallet"
+        },
+        {
+          "id": "b",
+          "text": "bag"
+        },
+        {
+          "id": "c",
+          "text": "shoes"
+        },
+        {
+          "id": "d",
+          "text": "socks"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q035",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "日本語で「wallet」を表す言葉はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "くつ"
+        },
+        {
+          "id": "b",
+          "text": "さいふ"
+        },
+        {
+          "id": "c",
+          "text": "くつした"
+        },
+        {
+          "id": "d",
+          "text": "ふく"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q039",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "【単語】「かばん」の意味はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "shoes"
+        },
+        {
+          "id": "b",
+          "text": "bag"
+        },
+        {
+          "id": "c",
+          "text": "socks"
+        },
+        {
+          "id": "d",
+          "text": "clothes"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q043",
+      "sectionId": "script-vocabulary",
+      "type": "single-choice",
+      "prompt": "日本語で「bag」を表す言葉はどれですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "くつした"
+        },
+        {
+          "id": "b",
+          "text": "ふく"
+        },
+        {
+          "id": "c",
+          "text": "かばん"
+        },
+        {
+          "id": "d",
+          "text": "ぼうし"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q003",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "レストランで店員に何かをたずねたいです。何と言いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "「すみません」"
+        },
+        {
+          "id": "b",
+          "text": "「ごちそうさま」"
+        },
+        {
+          "id": "c",
+          "text": "「かんぱい」"
+        },
+        {
+          "id": "d",
+          "text": "「いらっしゃいませ」"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q004",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "友だちを試合にしょうたいしました。友だちは「ぜひ！」と言いました。友だちはどうですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "The friend is happy to come."
+        },
+        {
+          "id": "b",
+          "text": "The friend is busy."
+        },
+        {
+          "id": "c",
+          "text": "The friend is sick."
+        },
+        {
+          "id": "d",
+          "text": "The friend is angry."
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q008",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にレストランで公園を散歩するをしませんか。」 B:「いいですね。午前11時に行きましょう。」\n二人はどこへ行きますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "the tennis court"
+        },
+        {
+          "id": "b",
+          "text": "the art museum"
+        },
+        {
+          "id": "c",
+          "text": "the park"
+        },
+        {
+          "id": "d",
+          "text": "the restaurant"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q012",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にレストランで公園を散歩するをしませんか。」 B:「いいですね。午前11時に行きましょう。」\n二人はいつ会いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "土曜日の午前11時"
+        },
+        {
+          "id": "b",
+          "text": "土曜日の午後3時"
+        },
+        {
+          "id": "c",
+          "text": "土曜日の午後4時"
+        },
+        {
+          "id": "d",
+          "text": "土曜日の午後5時"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q016",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にレストランで公園を散歩するをしませんか。」 B:「いいですね。午前11時に行きましょう。」\nBさんはどう答えましたか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "時間をたずねています。"
+        },
+        {
+          "id": "b",
+          "text": "誘いを受けています。"
+        },
+        {
+          "id": "c",
+          "text": "誘いを断っています。"
+        },
+        {
+          "id": "d",
+          "text": "道をたずねています。"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q020",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にデパートで料理をするをしませんか。」 B:「いいですね。午後1時に行きましょう。」\n二人は何をしますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "go shopping"
+        },
+        {
+          "id": "b",
+          "text": "play tennis"
+        },
+        {
+          "id": "c",
+          "text": "visit an art museum"
+        },
+        {
+          "id": "d",
+          "text": "cook a meal"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q024",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にデパートで料理をするをしませんか。」 B:「いいですね。午後1時に行きましょう。」\n二人はどこへ行きますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "the department store"
+        },
+        {
+          "id": "b",
+          "text": "the art museum"
+        },
+        {
+          "id": "c",
+          "text": "the park"
+        },
+        {
+          "id": "d",
+          "text": "the station"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q028",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にデパートで料理をするをしませんか。」 B:「いいですね。午後1時に行きましょう。」\n二人はいつ会いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "土曜日の午後4時"
+        },
+        {
+          "id": "b",
+          "text": "土曜日の午後1時"
+        },
+        {
+          "id": "c",
+          "text": "土曜日の午後5時"
+        },
+        {
+          "id": "d",
+          "text": "土曜日の午後6時"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q032",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にデパートで料理をするをしませんか。」 B:「いいですね。午後1時に行きましょう。」\nBさんはどう答えましたか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "誘いを断っています。"
+        },
+        {
+          "id": "b",
+          "text": "道をたずねています。"
+        },
+        {
+          "id": "c",
+          "text": "誘いを受けています。"
+        },
+        {
+          "id": "d",
+          "text": "時間をたずねています。"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q036",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にテニスコートで昼ごはんを食べるをしませんか。」 B:「いいですね。午後2時に行きましょう。」\n二人は何をしますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "eat lunch"
+        },
+        {
+          "id": "b",
+          "text": "visit an art museum"
+        },
+        {
+          "id": "c",
+          "text": "walk in a park"
+        },
+        {
+          "id": "d",
+          "text": "meet a friend"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q040",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にテニスコートで昼ごはんを食べるをしませんか。」 B:「いいですね。午後2時に行きましょう。」\n二人はどこへ行きますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "the park"
+        },
+        {
+          "id": "b",
+          "text": "the tennis court"
+        },
+        {
+          "id": "c",
+          "text": "the station"
+        },
+        {
+          "id": "d",
+          "text": "the festival"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q044",
+      "sectionId": "conversation-expression",
+      "type": "single-choice",
+      "prompt": "次の会話を読んでください。\nA:「土曜日にテニスコートで昼ごはんを食べるをしませんか。」 B:「いいですね。午後2時に行きましょう。」\n二人はいつ会いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "土曜日の午後5時"
+        },
+        {
+          "id": "b",
+          "text": "土曜日の午後6時"
+        },
+        {
+          "id": "c",
+          "text": "土曜日の午後2時"
+        },
+        {
+          "id": "d",
+          "text": "土曜日の午後7時"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q006",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Ashita no yoru, hima desu ka?\" B: \"Sumimasen, ashita wa chotto...\" What does B mean?",
+      "options": [
+        {
+          "id": "a",
+          "text": "B is not free tomorrow"
+        },
+        {
+          "id": "b",
+          "text": "B wants to meet tomorrow"
+        },
+        {
+          "id": "c",
+          "text": "B is asking the time"
+        },
+        {
+          "id": "d",
+          "text": "B is happy to come"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q009",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Kondo no nichiyо-bi, toshokan de benkyо shimasen ka?\" What is A suggesting?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Studying at the library"
+        },
+        {
+          "id": "b",
+          "text": "Buying books"
+        },
+        {
+          "id": "c",
+          "text": "Reading at a cafe"
+        },
+        {
+          "id": "d",
+          "text": "Watching a movie"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q013",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) B: \"Sumimasen, koko ni suwatte mo ii desu ka?\" What does B want to do?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sit here"
+        },
+        {
+          "id": "b",
+          "text": "Stand here"
+        },
+        {
+          "id": "c",
+          "text": "Eat here"
+        },
+        {
+          "id": "d",
+          "text": "Smoke here"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q017",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Eki made arukimasu ka?\" B: \"Iie, basu de ikimasu.\" How will B go?",
+      "options": [
+        {
+          "id": "a",
+          "text": "By bus"
+        },
+        {
+          "id": "b",
+          "text": "On foot"
+        },
+        {
+          "id": "c",
+          "text": "By train"
+        },
+        {
+          "id": "d",
+          "text": "By taxi"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q021",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Kyо wa itsumo yori okite imasu.\" What is true about A?",
+      "options": [
+        {
+          "id": "a",
+          "text": "A woke up later than usual"
+        },
+        {
+          "id": "b",
+          "text": "A woke up earlier than usual"
+        },
+        {
+          "id": "c",
+          "text": "A did not sleep"
+        },
+        {
+          "id": "d",
+          "text": "A slept early"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q025",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) Clerk: \"Go-yoyaku no onamae wa?\" What does the clerk ask?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The name on the reservation"
+        },
+        {
+          "id": "b",
+          "text": "The address"
+        },
+        {
+          "id": "c",
+          "text": "The phone number"
+        },
+        {
+          "id": "d",
+          "text": "The payment method"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q029",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Kare wa mainichi hashi o renshu shite imasu.\" What does he practice every day?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Using chopsticks"
+        },
+        {
+          "id": "b",
+          "text": "Running"
+        },
+        {
+          "id": "c",
+          "text": "Singing"
+        },
+        {
+          "id": "d",
+          "text": "Cooking"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q033",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) B: \"Kono koen wa asa 6-ji ni akimasu.\" When does the park open?",
+      "options": [
+        {
+          "id": "a",
+          "text": "6:00 a.m."
+        },
+        {
+          "id": "b",
+          "text": "6:00 p.m."
+        },
+        {
+          "id": "c",
+          "text": "8:00 a.m."
+        },
+        {
+          "id": "d",
+          "text": "9:00 a.m."
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q037",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Sono hо, mizugi wa nai desu ka?\" What is A asking about?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Swimwear"
+        },
+        {
+          "id": "b",
+          "text": "Shoes"
+        },
+        {
+          "id": "c",
+          "text": "A jacket"
+        },
+        {
+          "id": "d",
+          "text": "A hat"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q041",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Yoyaku wa futsuka mae ni shite kudasai.\" By when should the reservation be made?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Two days before"
+        },
+        {
+          "id": "b",
+          "text": "Two weeks before"
+        },
+        {
+          "id": "c",
+          "text": "The day before"
+        },
+        {
+          "id": "d",
+          "text": "By 2:00"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q045",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Kion ga takakute, atama ga itai desu.\" Why does A have a headache?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The temperature is high"
+        },
+        {
+          "id": "b",
+          "text": "The room is noisy"
+        },
+        {
+          "id": "c",
+          "text": "A did not sleep"
+        },
+        {
+          "id": "d",
+          "text": "A is hungry"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q047",
+      "sectionId": "listening",
+      "type": "single-choice",
+      "prompt": "(Listening transcript) A: \"Go-ji ni o-wakare shimashou.\" What will happen at 5:00?",
+      "options": [
+        {
+          "id": "a",
+          "text": "They will say goodbye"
+        },
+        {
+          "id": "b",
+          "text": "They will meet"
+        },
+        {
+          "id": "c",
+          "text": "They will eat"
+        },
+        {
+          "id": "d",
+          "text": "They will start work"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q005",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "手紙：「土曜日の三時に駅で会いましょう。」いつ、どこで会いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saturday at 3:00 at the station"
+        },
+        {
+          "id": "b",
+          "text": "Sunday at 3:00 at the station"
+        },
+        {
+          "id": "c",
+          "text": "Saturday at 3:00 at the school"
+        },
+        {
+          "id": "d",
+          "text": "Sunday at 4:00 at the station"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q010",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "看板：「夏休みのあいだ、日曜も開いています。」ふだんと何が違いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "It opens on Sundays during summer"
+        },
+        {
+          "id": "b",
+          "text": "It closes earlier"
+        },
+        {
+          "id": "c",
+          "text": "It is cheaper"
+        },
+        {
+          "id": "d",
+          "text": "It moves to a new place"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q014",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "メール：「明日の朝、駅の北口で会いましょう。」どこで会いますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "North exit of the station"
+        },
+        {
+          "id": "b",
+          "text": "South exit of the station"
+        },
+        {
+          "id": "c",
+          "text": "In front of the shop"
+        },
+        {
+          "id": "d",
+          "text": "At the airport"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q018",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "立て札：「このエレベーターは千キロまでです。」何についての注意ですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "Weight limit"
+        },
+        {
+          "id": "b",
+          "text": "Age limit"
+        },
+        {
+          "id": "c",
+          "text": "Time limit"
+        },
+        {
+          "id": "d",
+          "text": "Speed limit"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q022",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "お知らせ：「水曜日は掃除のため、午前中休みます。」何曜日の午前中は休みですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wednesday"
+        },
+        {
+          "id": "b",
+          "text": "Tuesday"
+        },
+        {
+          "id": "c",
+          "text": "Thursday"
+        },
+        {
+          "id": "d",
+          "text": "Monday"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q026",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "メモ：「まずごはんをたいて、それからカレールーを入れてください。」最初に何をしますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "Cook the rice"
+        },
+        {
+          "id": "b",
+          "text": "Add the curry roux"
+        },
+        {
+          "id": "c",
+          "text": "Wash the dishes"
+        },
+        {
+          "id": "d",
+          "text": "Boil water"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q030",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "案内：「無料WiFiあり。パスワードはカウンターで聞いてください。」パスワードはどこで知りますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "At the counter"
+        },
+        {
+          "id": "b",
+          "text": "On the website"
+        },
+        {
+          "id": "c",
+          "text": "From a friend"
+        },
+        {
+          "id": "d",
+          "text": "On the door"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q034",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "手紙：「引っ越しのため、来月から店が変わります。」何が変わりますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "The shop's location"
+        },
+        {
+          "id": "b",
+          "text": "The shop's name"
+        },
+        {
+          "id": "c",
+          "text": "The shop's hours"
+        },
+        {
+          "id": "d",
+          "text": "The shop's owner"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q038",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "立て札：「大雨のときはこの道を通らないでください。」いつ注意が必要ですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "During heavy rain"
+        },
+        {
+          "id": "b",
+          "text": "During snow"
+        },
+        {
+          "id": "c",
+          "text": "At night"
+        },
+        {
+          "id": "d",
+          "text": "On weekends"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q042",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "看板：「セールは先着50名さま限定です。」セールはだれが利用できますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "The first 50 people"
+        },
+        {
+          "id": "b",
+          "text": "Anyone all day"
+        },
+        {
+          "id": "c",
+          "text": "Members only"
+        },
+        {
+          "id": "d",
+          "text": "Students only"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q046",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "メール：「資料は印刷しないで、画面で見てください。」資料をどうしますか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "View on screen"
+        },
+        {
+          "id": "b",
+          "text": "Print it"
+        },
+        {
+          "id": "c",
+          "text": "Send it back"
+        },
+        {
+          "id": "d",
+          "text": "Delete it"
+        }
+      ],
+      "points": 1
+    },
+    {
+      "id": "q048",
+      "sectionId": "reading",
+      "type": "single-choice",
+      "prompt": "次のお知らせを読んでください。\n【図書館からのお知らせ】月曜日は休みです。午前8時から午後3時まで利用できます。館内で食べないでください。\n何曜日が休みですか。",
+      "options": [
+        {
+          "id": "a",
+          "text": "月曜日"
+        },
+        {
+          "id": "b",
+          "text": "火曜日"
+        },
+        {
+          "id": "c",
+          "text": "水曜日"
+        },
+        {
+          "id": "d",
+          "text": "木曜日"
+        }
+      ],
+      "points": 1
+    }
+  ]
+}
